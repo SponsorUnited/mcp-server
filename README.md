@@ -8,6 +8,8 @@ This page covers **Claude Code**. For other apps, use these guides:
 - [claude.ai and Claude Desktop](docs/claude-ai-and-desktop.md)
 - [Codex](docs/codex.md)
 - [ChatGPT](docs/chatgpt.md)
+- [Gemini](docs/gemini.md)
+- [GitHub Copilot and Microsoft 365 Copilot](docs/copilot.md)
 
 ## What you need
 
